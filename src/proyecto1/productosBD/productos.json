@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Bluetooth",
+    "descripcion": "Auriculares inalámbricos con cancelación de ruido.",
+    "precio": 45.99,
+    "categoria": "Electrónica",
+    "imagen": "https://www.steren.com.co/media/catalog/product/cache/295a12aacdcb0329a521cbf9876b29e7/image/21867108a/audifonos-bluetooth-con-cancelacion-de-ruido-negros.jpg",
+    "destacado": true,
+    "stock": 10
+  },
+  {
+    "id": 2,
+    "nombre": "Zapatillas Deportivas",
+    "descripcion": "Zapatillas ligeras para correr, con suela antideslizante.",
+    "precio": 75.5,
+    "categoria": "Ropa",
+    "imagen": "https://images-cdn.ubuy.com.co/648e853569a3882430156fc6-zapatos-de-hombre-zapatillas-deportivas.jpg",
+    "destacado": false,
+    "stock": 20
+  },
+  {
+    "id": 3,
+    "nombre": "Smartwatch",
+    "descripcion": "Reloj inteligente con monitor de frecuencia cardiaca.",
+    "precio": 120.0,
+    "categoria": "Electrónica",
+    "imagen": "https://cubitt.com.co/cdn/shop/files/Reloj_Inteligente_Cubitt_CT-VIVA5_Rose_Gold_01.webp?v=1753078444&width=1000",
+    "destacado": true,
+    "stock": 15
+  },
+  {
+    "id": 4,
+    "nombre": "Camiseta Básica",
+    "descripcion": "Camiseta de algodón, disponible en varios colores.",
+    "precio": 15.0,
+    "categoria": "Ropa",
+    "imagen": "https://lukshop.vtexassets.com/arquivos/ids/852534-800-auto?v=638527737293570000&width=800&height=auto&aspect=true",
+    "destacado": false,
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "nombre": "Mochila de Cuero",
+    "descripcion": "Mochila elegante de cuero sintético, ideal para trabajo o estudio.",
+    "precio": 60.0,
+    "categoria": "Accesorios",
+    "imagen": "https://belcorpcolombia.vtexassets.com/arquivos/ids/967446-800-800?v=638572692175100000&width=800&height=800&aspect=true",
+    "destacado": true,
+    "stock": 12
+  }
+]
